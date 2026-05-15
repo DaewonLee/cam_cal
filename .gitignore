@@ -1,3 +1,10 @@
 __pycache__/
 *.pyc
 .DS_Store
+.codex
+calib_imgs/
+calib_imgs_left/
+calib_imgs_right/
+*.yaml
+apriltag_pose_fisheye_rect.py
+change_name.py
