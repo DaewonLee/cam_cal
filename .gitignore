@@ -5,6 +5,8 @@ __pycache__/
 calib_imgs/
 calib_imgs_left/
 calib_imgs_right/
+fisheye_img*/
+fisheye_*_clicks.csv
 *.yaml
 apriltag_pose_fisheye_rect.py
 change_name.py
