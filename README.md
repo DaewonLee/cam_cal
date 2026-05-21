@@ -39,6 +39,7 @@ environment when possible.
 
 ### Run
 
+When taking an image, align the straight blobs with vertical line from center to upward. 
 Put dome fisheye images in `fisheye_img_right/`, or pass another directory or
 glob with `--images`:
 
@@ -51,7 +52,8 @@ python calibrate_dome_fisheye.py --images "my_dome_images/*.jpg"
 ```
 
 The image opens in a black/white threshold preview. Boxes show the currently
-detected blobs and the status panel shows the blob count.
+detected blobs and the status panel shows the blob count. Adjust the threshold, filter and mask so that the total number of blobs is 133. It should be nice looking pattern.
+
 
 ### Interactive workflow
 
